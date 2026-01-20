@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Breast Cancer Prediction</title>
+</head>
+<body>
+    <h2>Enter Tumor Features</h2>
+    <form action="/predict" method="post">
+        Radius Mean: <input type="text" name="radius mean"><br>
+        Texture Mean: <input type="text" name="texture mean"><br>
+        Perimeter Mean: <input type="text" name="perimeter mean"><br>
+        Area Mean: <input type="text" name="area mean"><br>
+        Smoothness Mean: <input type="text" name="smoothness mean"><br>
+        <input type="submit" value="Predict">
+    </form>
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>

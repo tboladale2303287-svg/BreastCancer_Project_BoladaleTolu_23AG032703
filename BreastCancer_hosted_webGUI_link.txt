@@ -1,0 +1,6 @@
+Name: Boladale Tolu
+Matric Number: 23AG032703
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://your-render-url.onrender.com
+GitHub repository link: https://github.com/tboladale2303287-svg/BreastCancer_Project_BoladaleTolu_23AG032703.git
